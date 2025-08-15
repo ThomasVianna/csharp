@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "I2k/+BC0I3E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\thomas.vianna\\Documents\\VsCode\\csharpp\\csharpp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\thomas.vianna\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.5\\microsoft.aspnetcore.openapi.9.0.5.nupkg.sha512",
+    "C:\\Users\\thomas.vianna\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
